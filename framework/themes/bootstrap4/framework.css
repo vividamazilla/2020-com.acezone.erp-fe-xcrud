@@ -1,0 +1,452 @@
+.framework {
+    margin-bottom: 20px;
+}
+
+.framework-grouping-row {
+    background-color: #fbfbfb !important;
+    border-bottom: 2px solid #ddd9d9;
+    color: #ae0101;
+}
+
+.framework-grouping-row-sum {
+    background-color: #fbfbfb !important;
+    border-bottom: 2px solid #ddd9d9;
+    color: #ae0101;
+    font-weight: bold;
+}
+
+.framework-total-title {
+    text-align: right;
+    display: block;
+    padding-right: 50px;
+}
+
+.framework-list {
+    /*min-width: 100%;*/
+    /*width: auto;*/
+    display: table !important;
+    margin-bottom: 3px;
+    /*   table-layout: fixed;*/
+}
+
+.tabulator-row .tabulator-cell:last-of-type {
+    padding: 0!important;
+}
+
+.tabulator-row .btn-sm,
+.btn-xs {
+    padding: 3px 8px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+    margin: 1px;
+    left: 2px!important;
+}
+
+.parsley-custom-error-message,
+.parsley-errors-list {
+    color: #FF0000;
+    padding-left: 1px;
+    padding-top: 0px;
+    margin: 0;
+    margin-bottom: 5px;
+    list-style-type: none;
+}
+
+.framework-actions input {
+    float: right;
+}
+
+.clr {
+    clear: both;
+    font-size: 0;
+}
+
+.modal-dialog {
+    max-width: none!important;
+    width: 60%;
+}
+
+.tabulator-table {
+    width: 100%;
+}
+
+.tabulator-tableHolder {
+    min-height: 50px!important;
+}
+
+.framework-list th,
+.framework-list td {
+    /*white-space:nowrap;*/
+}
+
+.framework-column:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.framework-header {
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.framework-top-actions {
+    padding: 5px 0;
+}
+
+.framework-container {
+    position: relative;
+}
+
+.framework-list-container {
+    /*overflow-x: auto;*/
+    /* overflow-x: scroll;*/
+    clear: both;
+    width: 100%;
+    padding: 0!important;
+}
+
+.framework-nav {
+    padding: 15px 10px 5px;
+}
+
+.framework-nav>* {
+    vertical-align: top;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-right: 5px;
+}
+
+td.framework-actions {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.framework-actions a {
+    vertical-align: top;
+}
+
+.framework .framework-list .framework-row:hover td.framework-actions-fixed {
+    position: absolute;
+    right: 0;
+    border-left: none;
+    margin-top: -1px;
+}
+
+.framework-overlay {
+    /*display: none;*/
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    background: #fff 50% 50% no-repeat url(loading.gif);
+    opacity: 0.5;
+    width: 100%;
+}
+
+.framework-num {
+    color: #bbb;
+    width: 10px;
+}
+
+.framework-benchmark {
+    margin: 5px;
+    font-size: 10px;
+    line-height: 1.2;
+    float: right;
+    color: #999;
+}
+
+.framework-benchmark span {
+    margin: 0 5px;
+}
+
+table.framework-details.table td input,
+table.framework-details.table td select,
+table.framework-details.table td textarea {
+    margin-bottom: 0;
+}
+
+.framework .tab-content {
+    padding: 8px;
+    border: 1px solid #DDDDDD;
+    border-top: 0;
+}
+
+
+/*.framework .framework-remove-file{
+    vertical-align: bottom;
+    margin-left: 5px;
+}*/
+
+.framework .framework-file-container.error {
+    border: 1px solid #E20101;
+    background-color: #FFE4E4;
+    padding-left: 5px;
+}
+
+.framework .framework-file-container {
+    font-size: 14px;
+    line-height: 30px;
+}
+
+.framework .framework-file-container img {
+    max-width: 99%;
+    vertical-align: bottom;
+}
+
+.framework-add-file {
+    /*margin-top: 5px;*/
+    position: relative;
+    overflow: hidden;
+}
+
+input.framework-upload {
+    cursor: pointer;
+    direction: ltr;
+    font-size: 100%;
+    margin: 0;
+    opacity: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    transform: translate(-300px, 0px) scale(4);
+    -webkit-transform: translate(-300px, 0px) scale(4);
+    filter: progid: DXImageTransform.Microsoft.Alpha(opacity=0);
+}
+
+.framework .framework-list td.framework-sum {
+    font-weight: bold;
+}
+
+
+/* column styles */
+
+.framework-list td.align-left {
+    text-align: left
+}
+
+.framework-list td.align-right {
+    text-align: right;
+}
+
+.framework-list td.align-center {
+    text-align: center;
+}
+
+.framework-list td.font-bold {
+    font-weight: bold;
+}
+
+.framework-list td.font-italic {
+    font-style: italic;
+}
+
+.framework-list td.text-underline {
+    text-decoration: underline;
+}
+
+.framework .framework-list td .btn {
+    margin-top: -4px;
+    margin-bottom: -4px;
+}
+
+.framework-th th {
+    background: #efefef;
+    white-space: nowrap;
+}
+
+.framework .framework-daterange {
+    width: 80px;
+}
+
+.framework-googlemap img {
+    max-width: inherit;
+}
+
+.framework-search input,
+.framework-search select {
+    width: 10%;
+    margin: 0 5px 0 0;
+    vertical-align: top;
+    min-width: 120px;
+}
+
+.framework .btn-group {
+    white-space: nowrap;
+    margin-right: 5px;
+}
+
+.framework .btn-group .btn {
+    float: none !important;
+}
+
+.framework-upload-container img {
+    display: block;
+    max-width: 700px;
+    clear: both;
+    margin-bottom: 5px;
+}
+
+ul.framework-map-dropdown {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    border-radius: 2px;
+    box-shadow: 1px 2px 2px rgba(0, 0, 0, 0.3);
+    position: absolute;
+    z-index: 5;
+}
+
+ul.framework-map-dropdown li {
+    margin: 0;
+    padding: 3px 10px;
+    cursor: pointer;
+}
+
+ul.framework-map-dropdown li:hover {
+    background: #f4f4f4;
+}
+
+input.framework-inline {
+    display: inline-block;
+    width: 40%;
+    margin-right: 10px;
+}
+
+.framework-map {
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.075) inset;
+    margin: 10px 0;
+}
+
+
+/*.framework-radio-label,.framework-checkboxes-label{
+    display: block;
+}
+.framework-radio-label input,.framework-checkboxes-label input{
+    margin-right: 7px;
+}*/
+
+.framework .validation-error {
+    box-shadow: 0 0 1px red, 0 0 3px red !important;
+    background: #FFEBEB !important;
+}
+
+th.framework-actions {
+    width: 40px;
+}
+
+a.framework_modal {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/*.framework-view table tr td:first-child{
+    width: 30%;
+}*/
+
+
+/*td.details-label{
+    width: 30%;
+}*/
+
+
+/* messages */
+
+.framework-message {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    font-size: 15px;
+    padding: 10px 20px;
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(0, 0, 0, 0.05);
+    display: none;
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+    color: #fff;
+    color: rgba(255, 255, 255, 0.90);
+    cursor: pointer;
+    z-index: 500;
+}
+
+.framework-message.success {
+    background: #5AB95F;
+    border-top: 1px solid #8A1414;
+    border-bottom: 1px solid #8A1414;
+}
+
+.framework-message.error {
+    background: #D05C5C;
+    border-top: 1px solid #931C1C;
+    border-bottom: 1px solid #931C1C;
+}
+
+.framework-message.info {
+    background: #6CC3C6;
+    border-top: 1px solid #127B7C;
+    border-bottom: 1px solid #127B7C;
+}
+
+.framework-message.note {
+    background: #DDB75D;
+    border-top: 1px solid #A66E13;
+    border-bottom: 1px solid #A66E13;
+}
+
+.framework-toggle-show {
+    float: right;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: inherit;
+    margin: 8px;
+    cursor: pointer;
+}
+
+h2 {
+    border-bottom: 1px solid #ddd;
+}
+
+.framework-main-tab {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 15px 6px;
+    margin: 0 2px;
+    font-size: 20px;
+}
+
+#framework-modal-window .modal-body>span>img {
+    display: block;
+    width: 100%;
+}
+
+
+/* RTL */
+
+.framework.framework_rtl {
+    direction: rtl;
+}
+
+.framework.framework_rtl .framework-list .framework-row:hover td.framework-actions-fixed {
+    right: auto;
+    left: 1px;
+}
+
+.framework.framework_rtl .framework-toggle-show {
+    float: left;
+}
+
+.framework.framework_rtl .framework-button>i {
+    margin-right: auto;
+    margin-left: 4px;
+}
+
+.framework.framework_rtl .framework-details-table td:first-child {
+    text-align: left;
+}
+
+.tabulator {
+    background-color: transparent!important;
+}

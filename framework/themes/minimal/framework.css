@@ -1,0 +1,220 @@
+@import 'fonts.css';
+
+/* main framework container */
+.framework{
+    margin-bottom: 20px;
+    font-family: Helvetica, Tahoma, sans-serif;
+    font-size: 12px;
+    line-height: 20px;
+    color: #666699;
+    position: relative;
+}
+.framework-list-container{
+    overflow: auto;
+}
+
+.parsley-custom-error-message ,.parsley-errors-list{
+	color: #FF0000;
+    padding-left: 1px;
+    padding-top: 0px;
+    margin: 0;
+    margin-bottom: 5px;
+    list-style-type: none;
+}
+/* grid table */
+.framework-list{
+    min-width: 100%;
+    width: auto;
+    display: table !important;
+    margin: 0 0 3px;
+    border-spacing: 0;
+}
+
+/* grid column header */
+.framework-list th{
+    border-bottom: 2px solid #6678B1;
+    color: #003399;
+    font-size: 14px;
+    font-weight: normal;
+    padding: 10px 8px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* grid column with action */ 
+.framework-list th.framework-action:hover{
+    cursor: pointer;
+    color: #000099;
+}
+
+/* grid cell */
+.framework-list td{
+    border-bottom: 1px solid #ccc;
+    color: #666699;
+    padding: 6px 8px;
+    vertical-align: top;
+}
+
+/* row hover */
+.framework-list tr:hover > td{
+    color: #000099;
+}
+ /* grid buttons column */
+.framework-actions{
+    text-align: right;
+}
+
+/* h2 table header */
+.framework h2,.framework-main-tab{
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: normal;
+    margin: 5px 0 0;
+    padding: 5px;
+    border-bottom: 1px solid #ccc;
+    color: #666699;
+}
+
+/* toggle button */
+.framework-toggle-show{
+    font-size: 12px;
+    margin-top: 5px;
+    float: right;
+    cursor: pointer;
+    color: #666699;
+}
+.framework-toggle-show:hover{
+    color: #000099;
+}
+/* minimized tab */
+.framework-main-tab{
+    background: #fafafa;
+}
+
+/* buttons */
+.framework-button{
+    font-size: 14px;
+    margin: 0 5px;
+    color: #666699;
+}
+a.framework-button{
+    text-decoration: underline;
+}
+.framework-button > i{
+    font-size: 12px;
+    margin-right: 3px;
+    text-decoration: none;
+}
+.framework-actions .framework-button{
+    text-decoration: none;
+}
+.framework-button:hover{
+    color: #000099;
+}
+
+/* inputs */
+.framework input[type="text"],.framework select{
+    margin-right: 3px;
+}
+.framework-input-small{
+    width: 70px;
+}
+ /* pagination */
+.framework-pagination{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: inline;
+    font-size: 14px;
+}
+.framework-pagination li{
+    list-style: none;
+    display: inline;
+    margin: 0 5px;
+}
+.framework-pagination li a{
+    color: #666699;
+}
+.framework-pagination li a:hover{
+    color: #000099;
+}
+/* benchmark */
+.framework-benchmark{
+    display: block;
+    text-align: right;
+}
+.framework-benchmark span{
+    font-size: 10px;
+    margin: 0 5px;
+    color: #bbb;
+    line-height: 1.1;
+}
+
+/* details image */
+.framework-upload-container img{
+    display: block;
+}
+ /* upload file name */
+.framework-file-name > a{
+    font-size: 14px;
+    margin-right: 5px;
+}
+ /* tooltips */
+.framework-tooltip{
+    text-decoration: none;
+    font-size: 80%;
+    color: #AD2424;
+}
+
+
+/* messages */
+.framework-message{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    font-size: 15px;
+    padding: 10px 20px;
+    box-shadow: inset 0 -1px 0 rgba(0,0,0,0.05),inset 0 1px 0 rgba(0,0,0,0.05);
+    display: none;
+    text-shadow: 0 1px 0 rgba(0,0,0,0.4);
+    color: #fff;
+    color: rgba(255,255,255,0.90);
+    cursor: pointer;
+    z-index: 500;
+}
+.framework-message.success{
+    background: #5AB95F;
+    border-top: 1px solid #8A1414;
+    border-bottom: 1px solid #8A1414;
+}
+.framework-message.error{
+    background: #D05C5C;
+    border-top: 1px solid #931C1C;
+    border-bottom: 1px solid #931C1C;
+}
+.framework-message.info{
+    background: #6CC3C6;
+    border-top: 1px solid #127B7C;
+    border-bottom: 1px solid #127B7C;
+}
+.framework-message.note{
+    background: #DDB75D;
+    border-top: 1px solid #A66E13;
+    border-bottom: 1px solid #A66E13;
+}
+
+/* RTL */
+.framework.framework_rtl{
+    direction: rtl;
+}
+.framework.framework_rtl .framework-toggle-show{
+    float: left;
+}
+.framework.framework_rtl .framework-button > i{
+    margin-right: auto;
+    margin-left: 4px;
+}
+.framework.framework_rtl .framework-details-table td:first-child {
+    text-align: left;
+}

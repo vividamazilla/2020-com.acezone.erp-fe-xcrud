@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Configuration | xCRUD Docs</title>
+    <meta name="generator" content="VuePress 1.8.2">
+    
+    <meta name="description" content="xCRUD - Simple but powerful PHP, MySQL Create-Read-Update-Delete(CRUD) generator.">
+    <meta name="theme-color" content="#3eaf7c">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content=" black">
+    
+    <link rel="preload" href="/documentation/assets/css/0.styles.da2e4817.css" as="style"><link rel="preload" href="/documentation/assets/js/app.9d8e69d2.js" as="script"><link rel="preload" href="/documentation/assets/js/2.c5a8787f.js" as="script"><link rel="preload" href="/documentation/assets/js/14.15f9fc9c.js" as="script"><link rel="prefetch" href="/documentation/assets/js/10.0dddf169.js"><link rel="prefetch" href="/documentation/assets/js/11.5af90a63.js"><link rel="prefetch" href="/documentation/assets/js/12.73454049.js"><link rel="prefetch" href="/documentation/assets/js/13.01dfed14.js"><link rel="prefetch" href="/documentation/assets/js/15.8402b060.js"><link rel="prefetch" href="/documentation/assets/js/16.736ed17c.js"><link rel="prefetch" href="/documentation/assets/js/17.564a5ee8.js"><link rel="prefetch" href="/documentation/assets/js/18.a23f09c1.js"><link rel="prefetch" href="/documentation/assets/js/19.02ac57c0.js"><link rel="prefetch" href="/documentation/assets/js/20.46a44500.js"><link rel="prefetch" href="/documentation/assets/js/21.6ac44886.js"><link rel="prefetch" href="/documentation/assets/js/22.298eab37.js"><link rel="prefetch" href="/documentation/assets/js/23.ca81f921.js"><link rel="prefetch" href="/documentation/assets/js/24.2aea84a3.js"><link rel="prefetch" href="/documentation/assets/js/25.205f85fa.js"><link rel="prefetch" href="/documentation/assets/js/3.287f48c6.js"><link rel="prefetch" href="/documentation/assets/js/4.ade03d16.js"><link rel="prefetch" href="/documentation/assets/js/5.28dbe872.js"><link rel="prefetch" href="/documentation/assets/js/6.4dc1ab56.js"><link rel="prefetch" href="/documentation/assets/js/7.95be495c.js"><link rel="prefetch" href="/documentation/assets/js/8.caec5c2c.js"><link rel="prefetch" href="/documentation/assets/js/9.d585f20d.js">
+    <link rel="stylesheet" href="/documentation/assets/css/0.styles.da2e4817.css">
+  </head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="theme-container"><header class="navbar"><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="/documentation/" class="home-link router-link-active"><!----> <span class="site-name">xCRUD Docs</span></a> <div class="links"><div class="search-box"><input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="Guide" class="dropdown-title"><span class="title">Guide</span> <span class="arrow down"></span></button> <button type="button" aria-label="Guide" class="mobile-dropdown-title"><span class="title">Guide</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/guide/#basic-configuration-and-quick-start" class="nav-link">
+  Basic Configuration and Quick Start
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/#advanced-configuration" class="nav-link">
+  Advanced ConfiguratIon
+</a></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="xCRUD v1.6 Docs" class="dropdown-title"><span class="title">xCRUD v1.6 Docs</span> <span class="arrow down"></span></button> <button type="button" aria-label="xCRUD v1.6 Docs" class="mobile-dropdown-title"><span class="title">xCRUD v1.6 Docs</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/#main-features" class="nav-link">
+  xCRUD Main Features
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/" class="nav-link router-link-active">
+  Main Methods and Loading xCRUD
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/plugin-compat.html" class="nav-link">
+  Compatibility and Plug-ins
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/select-data.html" class="nav-link">
+  Data Selection
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/table-overview.html" class="nav-link">
+  Table Overview
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/create-edit.html" class="nav-link">
+  Create Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/field-types.html" class="nav-link">
+  Field Types
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/data-manip.html" class="nav-link">
+  Data Manipulation
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/themes.html" class="nav-link">
+  Theme Guide
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/date-time.html" class="nav-link">
+  Date and Time Formats
+</a></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="New in xCRUD v1.7" class="dropdown-title"><span class="title">New in xCRUD v1.7</span> <span class="arrow down"></span></button> <button type="button" aria-label="New in xCRUD v1.7" class="mobile-dropdown-title"><span class="title">New in xCRUD v1.7</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#modal-side-and-normal-edit" class="nav-link">
+  Modal, Side and Normal Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#tabulator-usage" class="nav-link">
+  Tabulator Usage
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#parsley-validator" class="nav-link">
+  Parsley Validator
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#bulk-selection-delete-edit" class="nav-link">
+  Bulk Selection, Delete &amp; Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#inline-editing" class="nav-link">
+  Inline Editing
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#toast-alerts" class="nav-link">
+  Toast Alerts
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#form-field-grouping" class="nav-link">
+  Form Field Grouping
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#form-navigation" class="nav-link">
+  Form Navigation
+</a></li></ul></div></div><div class="nav-item"><a href="https://xcrud.net/eshop/xcrud-pro-1-0-manual/" target="_blank" rel="noopener noreferrer" class="nav-link external">
+  xCRUD Pro Docs
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></div><div class="nav-item"><a href="https://xcrud.net/documentation/v1.6.html" target="_blank" rel="noopener noreferrer" class="nav-link external">
+  v1.6 Classic Docs
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></div> <!----></nav></div></header> <div class="sidebar-mask"></div> <aside class="sidebar"><nav class="nav-links"><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="Guide" class="dropdown-title"><span class="title">Guide</span> <span class="arrow down"></span></button> <button type="button" aria-label="Guide" class="mobile-dropdown-title"><span class="title">Guide</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/guide/#basic-configuration-and-quick-start" class="nav-link">
+  Basic Configuration and Quick Start
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/#advanced-configuration" class="nav-link">
+  Advanced ConfiguratIon
+</a></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="xCRUD v1.6 Docs" class="dropdown-title"><span class="title">xCRUD v1.6 Docs</span> <span class="arrow down"></span></button> <button type="button" aria-label="xCRUD v1.6 Docs" class="mobile-dropdown-title"><span class="title">xCRUD v1.6 Docs</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/#main-features" class="nav-link">
+  xCRUD Main Features
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/" class="nav-link router-link-active">
+  Main Methods and Loading xCRUD
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/plugin-compat.html" class="nav-link">
+  Compatibility and Plug-ins
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/select-data.html" class="nav-link">
+  Data Selection
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/table-overview.html" class="nav-link">
+  Table Overview
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/create-edit.html" class="nav-link">
+  Create Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/field-types.html" class="nav-link">
+  Field Types
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/data-manip.html" class="nav-link">
+  Data Manipulation
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/themes.html" class="nav-link">
+  Theme Guide
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/date-time.html" class="nav-link">
+  Date and Time Formats
+</a></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="New in xCRUD v1.7" class="dropdown-title"><span class="title">New in xCRUD v1.7</span> <span class="arrow down"></span></button> <button type="button" aria-label="New in xCRUD v1.7" class="mobile-dropdown-title"><span class="title">New in xCRUD v1.7</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#modal-side-and-normal-edit" class="nav-link">
+  Modal, Side and Normal Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#tabulator-usage" class="nav-link">
+  Tabulator Usage
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#parsley-validator" class="nav-link">
+  Parsley Validator
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#bulk-selection-delete-edit" class="nav-link">
+  Bulk Selection, Delete &amp; Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#inline-editing" class="nav-link">
+  Inline Editing
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#toast-alerts" class="nav-link">
+  Toast Alerts
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#form-field-grouping" class="nav-link">
+  Form Field Grouping
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#form-navigation" class="nav-link">
+  Form Navigation
+</a></li></ul></div></div><div class="nav-item"><a href="https://xcrud.net/eshop/xcrud-pro-1-0-manual/" target="_blank" rel="noopener noreferrer" class="nav-link external">
+  xCRUD Pro Docs
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></div><div class="nav-item"><a href="https://xcrud.net/documentation/v1.6.html" target="_blank" rel="noopener noreferrer" class="nav-link external">
+  v1.6 Classic Docs
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></div> <!----></nav>  <ul class="sidebar-links"><li><section class="sidebar-group depth-0"><p class="sidebar-heading open"><span>API</span> <!----></p> <ul class="sidebar-links sidebar-group-items"><li><a href="/documentation/api/" aria-current="page" class="sidebar-link">Main Methods</a></li><li><a href="/documentation/api/select-data.html" class="sidebar-link">Data Selection</a></li><li><a href="/documentation/api/table-overview.html" class="sidebar-link">Table Overview</a></li><li><a href="/documentation/api/create-edit.html" class="sidebar-link">Create / Edit</a></li><li><a href="/documentation/api/field-types.html" class="sidebar-link">Field types</a></li><li><a href="/documentation/api/data-manip.html" class="sidebar-link">Data manipulation</a></li></ul></section></li></ul> </aside> <main class="page"> <div class="theme-default-content content__default"><h1 id="configuration"><a href="#configuration" class="header-anchor">#</a> Configuration</h1> <h2 id="basic-configuration-and-quick-start"><a href="#basic-configuration-and-quick-start" class="header-anchor">#</a> Basic Configuration and Quick Start</h2> <p>Upload the folder with application to your local or remote server (by default, it is called &quot;xcrud&quot;). No matter how it will be named later, and where it will be located.</p> <div class="custom-block tip"><p class="custom-block-title">Important:</p> <p>Do not rename anything in the application folder!</p></div> <div class="custom-block tip"><p class="custom-block-title">Recommendation:</p> <p>Use <strong>UTF-8</strong> in your project. This will save you from a lot of problems with the encoding and localizations.</p></div> <p>Now you need to configure the default connection to the database and set the URL to the application folder.</p> <p>The configuration file is located in the application folder and is called Xcrud_config.php. This file contains all the basic settings, most of which you can change directly in the application initialization. More information about this you can read in the following sections of this documentation.</p> <div class="language-php extra-class"><pre class="language-php"><code><span class="token keyword">class</span> Xcrud_config<span class="token punctuation">{</span>
+    <span class="token comment">// default connection</span>
+    <span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token variable">$dbname</span> <span class="token operator">=</span> <span class="token string single-quoted-string">'dbname'</span><span class="token punctuation">;</span>
+    <span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token variable">$dbuser</span> <span class="token operator">=</span> <span class="token string single-quoted-string">'dbuser'</span><span class="token punctuation">;</span>
+    <span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token variable">$dbpass</span> <span class="token operator">=</span> <span class="token string single-quoted-string">'dbpass'</span><span class="token punctuation">;</span>
+    <span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token variable">$dbhost</span> <span class="token operator">=</span> <span class="token string single-quoted-string">'localhost'</span><span class="token punctuation">;</span>
+    <span class="token operator">...</span><span class="token operator">.</span>
+<span class="token comment">// more settings here... :) </span>
+</code></pre></div><p>When everything is set up, you can try to include the main application file, and create a new instance of the application.</p> <div class="language-php extra-class"><pre class="language-php"><code><span class="token keyword">include</span><span class="token punctuation">(</span><span class="token string single-quoted-string">'real_path/xcrud/xcrud.php'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token variable">$xcrud</span> <span class="token operator">=</span> <span class="token class-name static-context">Xcrud</span><span class="token operator">::</span><span class="token function">get_instance</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token variable">$xcrud</span><span class="token operator">-&gt;</span><span class="token function">table</span><span class="token punctuation">(</span><span class="token string single-quoted-string">'my_table'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token keyword">echo</span> <span class="token variable">$xcrud</span><span class="token operator">-&gt;</span><span class="token function">render</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre></div><p>That's it. If done correctly, you should see your table.</p> <p><strong>Note:</strong> If you start  with blank file, your result code must look like this</p> <div class="language-php extra-class"><pre class="language-php"><code><span class="token php language-php"><span class="token delimiter important">&lt;?php</span>
+    <span class="token keyword">include</span><span class="token punctuation">(</span><span class="token string single-quoted-string">'xcrud/xcrud.php'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token variable">$xcrud</span> <span class="token operator">=</span> <span class="token class-name static-context">Xcrud</span><span class="token operator">::</span><span class="token function">get_instance</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token variable">$xcrud</span><span class="token operator">-&gt;</span><span class="token function">table</span><span class="token punctuation">(</span><span class="token string single-quoted-string">'your_table'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token delimiter important">?&gt;</span></span>
+<span class="token doctype"><span class="token punctuation">&lt;!</span><span class="token doctype-tag">DOCTYPE</span> <span class="token name">HTML</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>html</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>head</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">http-equiv</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">&quot;</span>content-type<span class="token punctuation">&quot;</span></span> <span class="token attr-name">content</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">&quot;</span>text/html; charset=utf-8<span class="token punctuation">&quot;</span></span> <span class="token punctuation">/&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>title</span><span class="token punctuation">&gt;</span></span>Some page title<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>title</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>head</span><span class="token punctuation">&gt;</span></span>
+ 
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>body</span><span class="token punctuation">&gt;</span></span>
+ 
+<span class="token php language-php"><span class="token delimiter important">&lt;?php</span>
+    <span class="token keyword">echo</span> <span class="token variable">$xcrud</span><span class="token operator">-&gt;</span><span class="token function">render</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token delimiter important">?&gt;</span></span>
+ 
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>body</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>html</span><span class="token punctuation">&gt;</span></span>
+</code></pre></div><h2 id="advanced-configuration"><a href="#advanced-configuration" class="header-anchor">#</a> Advanced Configuration</h2> <p>The configuration file contains  default settings, you can customize the behavior xCRUD to your taste. The configuration file is well commented, you should not have any problems with the editing.</p> <div class="language-php extra-class"><pre class="language-php"><code><span class="token comment">/*xxx... */</span>
+</code></pre></div><h2 id=""><a href="#" class="header-anchor">#</a></h2></div> <footer class="page-edit"><!----> <div class="last-updated"><span class="prefix">Last Updated:</span> <span class="time">3/2/2021, 4:15:26 PM</span></div></footer> <!----> </main></div><div class="global-ui"></div></div>
+    <script src="/documentation/assets/js/app.9d8e69d2.js" defer></script><script src="/documentation/assets/js/2.c5a8787f.js" defer></script><script src="/documentation/assets/js/14.15f9fc9c.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Upload callbacks | xCRUD Docs</title>
+    <meta name="generator" content="VuePress 1.8.2">
+    
+    <meta name="description" content="xCRUD - Simple but powerful PHP, MySQL Create-Read-Update-Delete(CRUD) generator.">
+    <meta name="theme-color" content="#3eaf7c">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content=" black">
+    
+    <link rel="preload" href="/documentation/assets/css/0.styles.da2e4817.css" as="style"><link rel="preload" href="/documentation/assets/js/app.9d8e69d2.js" as="script"><link rel="preload" href="/documentation/assets/js/2.c5a8787f.js" as="script"><link rel="preload" href="/documentation/assets/js/17.564a5ee8.js" as="script"><link rel="prefetch" href="/documentation/assets/js/10.0dddf169.js"><link rel="prefetch" href="/documentation/assets/js/11.5af90a63.js"><link rel="prefetch" href="/documentation/assets/js/12.73454049.js"><link rel="prefetch" href="/documentation/assets/js/13.01dfed14.js"><link rel="prefetch" href="/documentation/assets/js/14.15f9fc9c.js"><link rel="prefetch" href="/documentation/assets/js/15.8402b060.js"><link rel="prefetch" href="/documentation/assets/js/16.736ed17c.js"><link rel="prefetch" href="/documentation/assets/js/18.a23f09c1.js"><link rel="prefetch" href="/documentation/assets/js/19.02ac57c0.js"><link rel="prefetch" href="/documentation/assets/js/20.46a44500.js"><link rel="prefetch" href="/documentation/assets/js/21.6ac44886.js"><link rel="prefetch" href="/documentation/assets/js/22.298eab37.js"><link rel="prefetch" href="/documentation/assets/js/23.ca81f921.js"><link rel="prefetch" href="/documentation/assets/js/24.2aea84a3.js"><link rel="prefetch" href="/documentation/assets/js/25.205f85fa.js"><link rel="prefetch" href="/documentation/assets/js/3.287f48c6.js"><link rel="prefetch" href="/documentation/assets/js/4.ade03d16.js"><link rel="prefetch" href="/documentation/assets/js/5.28dbe872.js"><link rel="prefetch" href="/documentation/assets/js/6.4dc1ab56.js"><link rel="prefetch" href="/documentation/assets/js/7.95be495c.js"><link rel="prefetch" href="/documentation/assets/js/8.caec5c2c.js"><link rel="prefetch" href="/documentation/assets/js/9.d585f20d.js">
+    <link rel="stylesheet" href="/documentation/assets/css/0.styles.da2e4817.css">
+  </head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="theme-container"><header class="navbar"><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="/documentation/" class="home-link router-link-active"><!----> <span class="site-name">xCRUD Docs</span></a> <div class="links"><div class="search-box"><input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="Guide" class="dropdown-title"><span class="title">Guide</span> <span class="arrow down"></span></button> <button type="button" aria-label="Guide" class="mobile-dropdown-title"><span class="title">Guide</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/guide/#basic-configuration-and-quick-start" class="nav-link">
+  Basic Configuration and Quick Start
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/#advanced-configuration" class="nav-link">
+  Advanced ConfiguratIon
+</a></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="xCRUD v1.6 Docs" class="dropdown-title"><span class="title">xCRUD v1.6 Docs</span> <span class="arrow down"></span></button> <button type="button" aria-label="xCRUD v1.6 Docs" class="mobile-dropdown-title"><span class="title">xCRUD v1.6 Docs</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/#main-features" class="nav-link">
+  xCRUD Main Features
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/" class="nav-link router-link-active">
+  Main Methods and Loading xCRUD
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/plugin-compat.html" class="nav-link">
+  Compatibility and Plug-ins
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/select-data.html" class="nav-link">
+  Data Selection
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/table-overview.html" class="nav-link">
+  Table Overview
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/create-edit.html" class="nav-link">
+  Create Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/field-types.html" class="nav-link">
+  Field Types
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/data-manip.html" class="nav-link">
+  Data Manipulation
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/themes.html" class="nav-link">
+  Theme Guide
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/date-time.html" class="nav-link">
+  Date and Time Formats
+</a></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="New in xCRUD v1.7" class="dropdown-title"><span class="title">New in xCRUD v1.7</span> <span class="arrow down"></span></button> <button type="button" aria-label="New in xCRUD v1.7" class="mobile-dropdown-title"><span class="title">New in xCRUD v1.7</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#modal-side-and-normal-edit" class="nav-link">
+  Modal, Side and Normal Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#tabulator-usage" class="nav-link">
+  Tabulator Usage
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#parsley-validator" class="nav-link">
+  Parsley Validator
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#bulk-selection-delete-edit" class="nav-link">
+  Bulk Selection, Delete &amp; Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#inline-editing" class="nav-link">
+  Inline Editing
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#toast-alerts" class="nav-link">
+  Toast Alerts
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#form-field-grouping" class="nav-link">
+  Form Field Grouping
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#form-navigation" class="nav-link">
+  Form Navigation
+</a></li></ul></div></div><div class="nav-item"><a href="https://xcrud.net/eshop/xcrud-pro-1-0-manual/" target="_blank" rel="noopener noreferrer" class="nav-link external">
+  xCRUD Pro Docs
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></div><div class="nav-item"><a href="https://xcrud.net/documentation/v1.6.html" target="_blank" rel="noopener noreferrer" class="nav-link external">
+  v1.6 Classic Docs
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></div> <!----></nav></div></header> <div class="sidebar-mask"></div> <aside class="sidebar"><nav class="nav-links"><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="Guide" class="dropdown-title"><span class="title">Guide</span> <span class="arrow down"></span></button> <button type="button" aria-label="Guide" class="mobile-dropdown-title"><span class="title">Guide</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/guide/#basic-configuration-and-quick-start" class="nav-link">
+  Basic Configuration and Quick Start
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/#advanced-configuration" class="nav-link">
+  Advanced ConfiguratIon
+</a></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="xCRUD v1.6 Docs" class="dropdown-title"><span class="title">xCRUD v1.6 Docs</span> <span class="arrow down"></span></button> <button type="button" aria-label="xCRUD v1.6 Docs" class="mobile-dropdown-title"><span class="title">xCRUD v1.6 Docs</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/#main-features" class="nav-link">
+  xCRUD Main Features
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/" class="nav-link router-link-active">
+  Main Methods and Loading xCRUD
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/plugin-compat.html" class="nav-link">
+  Compatibility and Plug-ins
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/select-data.html" class="nav-link">
+  Data Selection
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/table-overview.html" class="nav-link">
+  Table Overview
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/create-edit.html" class="nav-link">
+  Create Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/field-types.html" class="nav-link">
+  Field Types
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/api/data-manip.html" class="nav-link">
+  Data Manipulation
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/themes.html" class="nav-link">
+  Theme Guide
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/date-time.html" class="nav-link">
+  Date and Time Formats
+</a></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="New in xCRUD v1.7" class="dropdown-title"><span class="title">New in xCRUD v1.7</span> <span class="arrow down"></span></button> <button type="button" aria-label="New in xCRUD v1.7" class="mobile-dropdown-title"><span class="title">New in xCRUD v1.7</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#modal-side-and-normal-edit" class="nav-link">
+  Modal, Side and Normal Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#tabulator-usage" class="nav-link">
+  Tabulator Usage
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#parsley-validator" class="nav-link">
+  Parsley Validator
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#bulk-selection-delete-edit" class="nav-link">
+  Bulk Selection, Delete &amp; Edit
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#inline-editing" class="nav-link">
+  Inline Editing
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#toast-alerts" class="nav-link">
+  Toast Alerts
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#form-field-grouping" class="nav-link">
+  Form Field Grouping
+</a></li><li class="dropdown-item"><!----> <a href="/documentation/guide/v1.7-new.html#form-navigation" class="nav-link">
+  Form Navigation
+</a></li></ul></div></div><div class="nav-item"><a href="https://xcrud.net/eshop/xcrud-pro-1-0-manual/" target="_blank" rel="noopener noreferrer" class="nav-link external">
+  xCRUD Pro Docs
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></div><div class="nav-item"><a href="https://xcrud.net/documentation/v1.6.html" target="_blank" rel="noopener noreferrer" class="nav-link external">
+  v1.6 Classic Docs
+  <span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></div> <!----></nav>  <ul class="sidebar-links"><li><section class="sidebar-group depth-0"><p class="sidebar-heading open"><span>API</span> <!----></p> <ul class="sidebar-links sidebar-group-items"><li><a href="/documentation/api/" aria-current="page" class="sidebar-link">Main Methods</a></li><li><a href="/documentation/api/select-data.html" class="sidebar-link">Data Selection</a></li><li><a href="/documentation/api/table-overview.html" class="sidebar-link">Table Overview</a></li><li><a href="/documentation/api/create-edit.html" class="sidebar-link">Create / Edit</a></li><li><a href="/documentation/api/field-types.html" class="sidebar-link">Field types</a></li><li><a href="/documentation/api/data-manip.html" class="sidebar-link">Data manipulation</a></li></ul></section></li></ul> </aside> <main class="page"> <div class="theme-default-content content__default"><h1 id="upload-callbacks"><a href="#upload-callbacks" class="header-anchor">#</a> Upload callbacks</h1> <h2 id="before-upload-callable-path-runs-when-files-was-sent-to-a-server-but-not-processed-yet"><a href="#before-upload-callable-path-runs-when-files-was-sent-to-a-server-but-not-processed-yet" class="header-anchor">#</a> before_upload(callable, path) - runs when files was sent to a server, but not processed yet.</h2> <h2 id="after-upload-callable-path-file-was-uploaded-and-moved-to-deinstanation-folder-but-not-resized-yet-if-image"><a href="#after-upload-callable-path-file-was-uploaded-and-moved-to-deinstanation-folder-but-not-resized-yet-if-image" class="header-anchor">#</a> after_upload(callable, path) - file was uploaded and moved to deinstanation folder (but not resized yet, if image).</h2> <h2 id="after-resize-callable-path-file-was-already-resized-available-only-for-images"><a href="#after-resize-callable-path-file-was-already-resized-available-only-for-images" class="header-anchor">#</a> after_resize(callable, path) - file was already resized.  Available only for images.</h2> <p>Callback function example:</p> <div class="language- extra-class"><pre><code>    function file_callback($field,$filename,$file_path,$config,$xcrud){
+        ...
+    }
+
+$field - full field name (table and culumn with dot separator)
+$filename - name of the file (not available for before_upload())
+$file_path - full file path with file name (not available for before_upload())
+$config - array with parameters from change_type() method (4th parameter).
+$xcrud - xcrud instance
+</code></pre></div><h1 id="other-callbacks"><a href="#other-callbacks" class="header-anchor">#</a> Other callbacks</h1> <p>before_list(callable, path) - can run before grid will be displayed.</p> <div class="language- extra-class"><pre><code>    // function in functions.php
+    function before_list_callback($grid_data, $xcrud){
+        print_r($grid_data);
+    }
+</code></pre></div><p>before_create(callable, path) , before_edit(...), before_view(...) - can run before details view will be displayed.</p> <div class="language- extra-class"><pre><code>    // function in functions.php (before edit/view)
+    function before_details_callback($row_data, $primary, $xcrud){
+         echo $row_data-&gt;get('username'); // like 'postdata'
+    }
+
+    // function in functions.php (before create, there is no primary)
+    function before_details_callback($row_data, $xcrud){
+         echo $row_data-&gt;get('username'); // like 'postdata'
+    }
+</code></pre></div><p>Database instanse</p> <p>In all external files you can use xcrud database instanse:</p> <div class="language- extra-class"><pre><code>    $db = Xcrud_db::get_instance();
+    $db-&gt;query(...) // executes query, returns count of affected rows
+    $db-&gt;result(); // loads results as list of arrays
+    $db-&gt;row(); // loads one result row as associative array
+    $var = $db-&gt;escape($var); // escapes variable, ads single quotes
+    $db-&gt;insert_id(); // returns last insert id
+</code></pre></div><p>Control file type with upload callback (quick sample):</p> <div class="language- extra-class"><pre><code>    $xcrud-&gt;after_upload('after_upload_example');
+</code></pre></div><p>functions.php:</p> <div class="language- extra-class"><pre><code>    function after_upload_example($field, $file_name, $file_path, $params, $xcrud){
+        $ext = trim(strtolower(strrchr($file_name, '.')), '.');
+        if($ext != 'pdf' &amp;&amp; $field == 'uploads.simple_upload'){ // you can use other check-in
+            unlink($file_path);
+            $xcrud-&gt;set_exception('simple_upload','This is not PDF','error');
+        }
+    }
+</code></pre></div><p>Additional variables</p> <p>This methods allow you to send custom data in xcrud's templates or in calback functions.</p> <p>set_var( var_name, value ) - set user variable</p> <p>get_var( var_name ) - get user variable</p> <p>unset_var( var_name ) - unset user variable</p> <p>Interactive ajax callbacks</p> <p>You can easy create some actions with callback on server side in xcrud's grid (see example)</p> <p>First you must create callback (like other callbacks) with method 'create action()'.</p> <p>create_action( action_name, callable, [path] ) - action_name - name of your action, callable - name of your callback (function or method), path (optional) - path to your file with function, default is 'functions.php'.</p> <div class="language- extra-class"><pre><code>    $xcrud-&gt;create_action('my_action','my_function'); 
+</code></pre></div><p>Than, create function in your functions.php (or you can use other file)</p> <div class="language- extra-class"><pre><code>    function my_functions($xcrud){
+        // some manipulations
+    } 
+</code></pre></div><p>Finally, create button or link (or any) with specific class and data attributes. Simpliest button will be:</p> <div class="language- extra-class"><pre><code>    &lt;button class=&quot;xcrud-action&quot; data-task=&quot;action&quot; data-action=&quot;my_action&quot;&gt;GO!&lt;/button&gt; 
+</code></pre></div><p>This is required. You can define any other data attributes and all of them will be sent with action. To receive them in callback function you must call get() method with your attribute name in parameter (without data- prefix):</p> <div class="language- extra-class"><pre><code>    function my_functions($xcrud){
+        $myvalue = $xcrud-&gt;get('myvalue'); // data-myvalue attr.
+        // some manipulations
+    }  
+</code></pre></div><p>Returning errors from callback function</p> <p>You can do you own validation or something more in any callback function during saving and return user back to form.</p> <p>set_exception( [fields] , [text], [message_type] ) - fields - highlighted fields in form, text - error message, message_type - type of error message (error, note, success, info), just css class for message box, default is 'error'.
+All arguments is optional.</p> <div class="language- extra-class"><pre><code>    // function in functions.php
+    function hash_password($postdata, $primary, $xcrud){
+        $pass = $postdata-&gt;get('password');
+        if(preg_match('/[a-zA-Z]+/u',$pass) &amp;&amp; preg_match('/[0-9]+/u',$pass)){
+            $postdata-&gt;set('password', sha1( $pass ) );    
+        }
+        else{
+            $xcrud-&gt;set_exception('password','Your password is too simple.');
+        }
+    }</code></pre></div></div> <footer class="page-edit"><!----> <div class="last-updated"><span class="prefix">Last Updated:</span> <span class="time">3/2/2021, 4:15:26 PM</span></div></footer> <!----> </main></div><div class="global-ui"></div></div>
+    <script src="/documentation/assets/js/app.9d8e69d2.js" defer></script><script src="/documentation/assets/js/2.c5a8787f.js" defer></script><script src="/documentation/assets/js/17.564a5ee8.js" defer></script>
+  </body>
+</html>

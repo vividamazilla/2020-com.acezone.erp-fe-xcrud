@@ -1,0 +1,854 @@
+<!doctype html>  
+<!--[if IE 6 ]><html lang="en-us" class="ie6"> <![endif]-->
+<!--[if IE 7 ]><html lang="en-us" class="ie7"> <![endif]-->
+<!--[if IE 8 ]><html lang="en-us" class="ie8"> <![endif]-->
+<!--[if (gt IE 7)|!(IE)]><!-->
+<html lang="en-us"><!--<![endif]-->
+<head>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-160326193-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	
+	  gtag('config', 'UA-160326193-1');
+	</script>
+
+	<meta charset="utf-8">
+	
+	<title>xCRUD v.1.7 - Documentation and code examples</title>
+	
+	<meta name="description" content="">
+	<meta name="author" content="">
+	<meta name="copyright" content="">
+	<meta name="generator" content="Documenter v2.0 http://rxa.li/documenter">
+	<meta name="date" content="2014-10-05T00:00:00+02:00">
+	
+	<link rel="stylesheet" href="assets/css/documenter_style.css" media="all">
+	<link rel="stylesheet" href="assets/js/google-code-prettify/prettify.css" media="screen">
+	<script src="assets/js/google-code-prettify/prettify.js"></script>
+
+	
+	
+	<script src="assets/js/jquery.js"></script>
+	
+	<script src="assets/js/jquery.scrollTo.js"></script>
+	<script src="assets/js/jquery.easing.js"></script>
+	
+	<script>document.createElement('section');var duration='500',easing='swing';</script>
+	<script src="assets/js/script.js"></script>
+	
+	<style>
+	    table {
+		    border-collapse: collapse;
+		    border: 1px solid #898383;
+		    width:100%;
+		}
+		tr{
+			background: #e5e5e5;
+		    border: 1px solid #bdb9b9;
+		    padding: 10px;
+		}
+		
+		html{background-color:#EEEEEE;color:#383838;}
+		::-moz-selection{background:#333636;color:#BBDC70;}
+		::selection{background:#333636;color:#BBDC70;}
+		#documenter_sidebar #documenter_logo{background-image:url(assets/images/image_3.png);}
+		a{color:#008C9E;}
+		.btn {
+			border-radius:3px;
+		}
+		.btn-primary {
+			  background-image: -moz-linear-gradient(top, #008C9E, #006673);
+			  background-image: -ms-linear-gradient(top, #008C9E, #006673);
+			  background-image: -webkit-gradient(linear, 0 0, 0 008C9E%, from(#343838), to(#006673));
+			  background-image: -webkit-linear-gradient(top, #008C9E, #006673);
+			  background-image: -o-linear-gradient(top, #008C9E, #006673);
+			  background-image: linear-gradient(top, #008C9E, #006673);
+			  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#008C9E', endColorstr='#006673', GradientType=0);
+			  border-color: #006673 #006673 #bfbfbf;
+			  color:#FFFFFF;
+		}
+		.btn-primary:hover,
+		.btn-primary:active,
+		.btn-primary.active,
+		.btn-primary.disabled,
+		.btn-primary[disabled] {
+		  border-color: #008C9E #008C9E #bfbfbf;
+		  background-color: #006673;
+		}
+		hr{border-top:1px solid #D4D4D4;border-bottom:1px solid #FFFFFF;}
+		#documenter_sidebar, #documenter_sidebar ul a{background-color:#343838;color:#FFFFFF;}
+		#documenter_sidebar ul a{-webkit-text-shadow:1px 1px 0px #494F4F;-moz-text-shadow:1px 1px 0px #494F4F;text-shadow:1px 1px 0px #494F4F;}
+		#documenter_sidebar ul{border-top:1px solid #212424;}
+		#documenter_sidebar ul a{border-top:1px solid #494F4F;border-bottom:1px solid #212424;color:#FFFFFF;}
+		#documenter_sidebar ul a:hover{background:#333636;color:#BBDC70;border-top:1px solid #333636;}
+		#documenter_sidebar ul a.current{background:#333636;color:#BBDC70;border-top:1px solid #333636;}
+		#documenter_copyright{display:block !important;visibility:visible !important;}
+	</style>
+	
+</head>
+<body class="documenter-project-xcrud-v16">
+	<div id="documenter_sidebar">
+		<a href="#documenter_cover" id="documenter_logo"></a>
+		<ul id="documenter_nav">
+			<li><a class="current" href="#documenter_cover">Start</a></li>
+				
+			<li><a href="#display_modal_side" title="1. Modal, Side and Normal Edit">1. Modal, Side and Normal Edit</a></li>
+			<li><a href="#tabulator_usage" title="2. Tabulator Usage">2. Tabulator Usage</a></li>
+			<li><a href="#parsley_validator" title="3. Parsley Validation.">3. Parsley Validation.</a></li>
+			<li><a href="#bulk_delete" title="4. Bulk Delete.">4. Bulk Delete.</a></li>
+			<li><a href="#inline_editing" title="5. Bulk Delete.">5. Inline Editing.</a></li>
+			<li><a href="#toast_alerts" title="6. Toast alerts.">6. Toast Alerts.</a></li>
+			<li><a href="#form_field_grouping" title="7. Form Field Grouping.">7. Form Field Grouping.</a></li>
+			<li><a href="#form_edit_nav" title="8. Form Edit Navigation Next - Previous.">8. Form Edit Navigation Next - Previous.</a></li>
+			<li><a href="#resources_and_thanks" title=". Resources and thanks">9. Resources and Thanks</a></li>
+
+		</ul>
+		<div id="documenter_copyright">Copyright f0ska 2014<br>
+		made with the <a href="http://rxa.li/documenter">Documenter v2.0</a> 
+		</div>
+	</div>
+	<div id="documenter_content">
+	<section id="documenter_cover">
+	<h1>xCRUD v.1.7</h1>
+	<h2>Documentation and code examples for the new features</h2>
+	<div id="documenter_buttons">
+		
+	</div>
+	<hr>
+	
+	<p>xCRUD - is a simple-usage but powerful Create-Read-Update-Delete application for php and MySQL.</p>
+	</section>
+	
+<section id="display_modal_side">
+	<div class="page-header"><h3>1. Modal, Side and Normal Edit</h3><hr class="notop"></div>
+<h4>Modal View</h4>
+<p style="color: rgb(34, 34, 34); font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;">
+	<br>
+	Forms can be display in modal view. The modals are draggable. The settings to enable or disable modal view is specific to each form.
+	<br>
+	By default forms are in normal mode where editign replaces the records list and on return, the list is displayed again
+	<br>
+	To display forms in Side View you need to define the following line anywhere in your form as shown below </p>
+
+<pre class="prettyprint lang-php linenums">
+
+     $xcrud->is_edit_modal(true);
+     
+</pre>
+
+<h4>Side View</h4>
+<p style="color: rgb(34, 34, 34); font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;">
+	<br>
+	Forms can be display in side view. This means the edit or add form is on the side. of the list. The settings to enable or disable side view is specific to each form.
+	<br>
+	By default forms are in normal mode where editing replaces the records list and on return the list is displayed again
+	<br>
+	You can manipulate the themes to specify where to load the edit form. If you are using the theme 'default' You will change 'xcrud/themes/default/xcrud_list_view.php'. You will then move the code section with the class "edit_side_panel".
+	<br>
+	To display forms in Side View you need to define the following line anywhere in your form as shown below
+	</p>
+
+<pre class="prettyprint lang-php linenums">
+
+     $xcrud->is_edit_side(true);
+     
+</pre>
+	
+</section>
+
+
+<section id="tabulator_usage">
+	<div class="page-header"><h3>2. Tabulator Usage</h3><hr class="notop"></div>
+<h4>Modal View</h4>
+<p style="color: rgb(34, 34, 34); font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;">
+	<br>
+	Tabulator is a powerfull script on its own and can be gotten from <a href="http://tabulator.info/">Tabulator Site</a>
+	<br>
+	Xcrud has provided a mechanism to import and utilize some of the features in it. It has alot of features and xcrud 1.7 has utilized a couple of them	
+	<br>
+	To enable tabulator you should follow the steps below
+	</p>
+	<ul>
+		<li>
+		<em><strong>1</strong> - </em>Enable tabulator in you file. You do that by using the line below
+	   
+<pre class="prettyprint lang-php linenums">
+    $xcrud->tabulator_active(true);
+</pre>
+		</li>
+		<li>
+		<em><strong>2</strong> - </em>Define Main Table Properties - This are properties that affect the whole table at large <br>
+		Note that these properties are exactly as shown in the <a href="http://tabulator.info/">Tabulator Site</a>. 
+		<br>We will just define a couple of supported fields below, the rest can be gotten from the <a href="http://tabulator.info/">Tabulator Site</a>. 
+	   
+<pre class="prettyprint lang-php linenums">
+    {define xcrud instance properties}
+    
+    //Define table  properties here
+    $xcrud->tabulator_main_properties('
+              movableColumns: true,
+              headerVisible:true,
+              width: "100%",
+              height: "400px",
+              groupStartOpen:true,
+              placeholder:"No Data Available",
+              tooltipsHeader:true,
+			  tooltips:true'); //'layout: "fitColumns",
+	?>		  
+</pre>
+		</li>
+		<li>
+		<em><strong>3</strong> - </em>Define Column Properties - This are properties affect only the column scope only <br>
+	   
+<pre class="prettyprint lang-php linenums">
+	//Define column properties
+	//make the column frozen (basically stuck to the right) and also when the view width is small make it responsive
+    $xcrud->tabulator_column_properties('amount','responsiveLayout:"collapse",align:"right",frozen:true');
+	?>		  
+</pre>
+		
+		<h4>Column properties supported are </h4>
+		<table>
+			<tr>
+				<td>Layout
+				hozAlign </td><td> sets the horizontal text alignment for this column (left|center|right)
+				</td>
+			</tr>
+			<tr>
+				<td>Layout
+				vertAlign </td><td> sets the vertical text alignment for this column (top|middle|bottom)
+				</td>
+			</tr>
+			<tr>
+				<td>Layout
+				minWidth </td><td>  sets the minimum width of this column, this should be set in pixels (this takes priority over the global option of columnMinWidth)
+				</td>
+			</tr>
+			<tr>
+				<td>Layout
+				widthGrow </td><td>  when using fitColumns layout mode, determines how much the column should grow to fill available space (see Table Layout for more details)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				widthShrink </td><td>  when using fitColumns layout mode, determines how much the column should shrink to fit available space (see Table Layout for more details)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				resizable </td><td>  set whether column can be resized by user dragging its edges (see Table Layout for more details)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				frozen </td><td>  freezes the column in place when scrolling (see Frozen Columns for more details)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				responsive </td><td>  an integer to determine when the column should be hidden in responsive mode (see Responsive Layout for more details)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				tooltip </td><td>  sets the on hover tooltip for each cell in this column (see Formatting Data for more details)
+				</td>
+			</tr>
+			
+			<tr>
+				<td>
+				cssClass </td><td> sets css classes on header and cells in this column. (value should be a string containing space separated class names)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				rowHandle </td><td>  sets the column as a row handle, allowing it to be used to drag movable rows. (see Movable Rows for more details)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				htmlOutput </td><td>  show or hide column in the getHtml function output (see Retrieve Data as HTML Table for more details)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				print </td><td>  show or hide column in the print output (see Printing for more details)
+				</td>
+			</tr>
+			<tr>
+				<td>
+				clipboard </td><td>  show or hide column in the clipboard output (see Clipboard for more details)
+				</td>
+			</tr>
+			
+		</table>
+		</li> 
+	</ul>
+	
+	<br>
+	We might not exhaust all column properties but you can always cross reference in tabulator - <a href="http://tabulator.info/docs/4.7/columns">column section
+	<br><br>Credit goes to tabulator script!</a>.
+
+</section>
+
+<section id="parsley_validator">
+	<div class="page-header"><h3>3. Parsley Validator</h3><hr class="notop"></div>
+
+<p style="color: rgb(34, 34, 34); font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;">
+	<br>
+	Parsley JS is a powerfull script on its own and can be gotten from <a href="https://parsleyjs.org/">Parsley Site</a>
+	<br>
+	Xcrud on its own has a strong inbuild validation tool as shown in version 1.6 documentation. It uses validation pattern i.e validation_pattern( field(s), pattren ) 
+	<br>
+	Now with parsley validation, xcrud is able to achieve validation in a better way. The benefits of parsley is
+	<ul>
+		<li>- Dynamic validation</li>
+		<li>- Validation when typing</li>
+		<li>- Better display of validation errors</li>
+	</ul>	
+	<br>
+	To enable parsley validations you should follow the steps below
+	</p>
+	
+	<ul>
+		<li>
+		<h4>Enable parsley in your file. You do that by using the line below</h4>
+	   
+<pre class="prettyprint lang-php linenums">
+    $xcrud->parsley_active(true);
+</pre>
+		</li>
+		<li>
+<h4>Define Validation Properties - This are properties are defined per column</h4> <br>
+		Note that these properties are exactly as shown in the <a href="https://parsleyjs.org/doc/index.html">Parsley Site</a>. 
+		<br>We will just define a couple of supported fields below, the rest can be gotten from the <a href="https://parsleyjs.org/doc/index.html">Parsley Site</a>. 
+	     
+	    <br>
+	    When defining a field validation properties the following is important
+	    
+	   </li>
+	 </ul>  
+	 
+<pre class="prettyprint lang-php linenums"> 		  
+$xcrud = Xcrud::get_instance();
+$xcrud->table('employees');
+$xcrud->set_attr('lastName',array('id'=>'user','data-role'=>'admin'));	
+//Activate parslet validation
+$xcrud->parsley_active(true);
+//Ensure First Name is alpha numeric	
+$xcrud->set_attr('firstName',array('data-parsley-trigger'=>'change','id'=>'user','data-parsley-type'=>'alphanum'));
+//ensure valid email and display "Email not valid"
+$xcrud->set_attr('email',array('data-parsley-trigger'=>'change','id'=>'user','data-parsley-type'=>'email','data-parsley-error-message'=>"Email not valid"));	
+//ensure office Code is between 3 and 5 number characters
+$xcrud->set_attr('officeCode',array('id'=>'user','data-parsley-type'=>'digits','data-parsley-length'=>"[3,5]"));	    
+$xcrud->button('javascript:void(0);','My Title','icon-link','',array('target'=>'_blank'));
+echo $xcrud->render();
+	?>
+</pre>
+	      
+	    <h5>Define Trigger</h5>
+	    What triggers the validation . 'data-parsley-trigger'=>'change'
+	    
+	    <br>
+	    <br>
+	    <table class="table table-stripped table-bordered">
+          <thead>
+            <tr>
+              <th class="col-md-1" style="width:400px;">API</th>
+              <th class="col-md-4">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>data-parsley-trigger="input"</code></td>
+              <td>Specify one or many javascript events that will trigger item validation, before any failure. To set multiple events, separate them with a space <code>data-parsley-trigger="focusin focusout"</code>. Default is <code>null</code>. <a href="http://api.jquery.com/category/events/" target="_blank">See the various events supported by jQuery.</a></td>
+            </tr>
+            <tr>
+              <td><code>data-parsley-trigger-after-failure="focusout"</code></td>
+              <td>Specify one or many javascript events that will trigger item validation, after the first failure. Default is <a href="https://developer.mozilla.org/en-US/docs/Web/Events/input"><code>'input'</code></a>.</td>
+            </tr>
+            <tr>
+              <td><code>data-parsley-no-focus</code></td>
+              <td>If this field fails, do not focus on it (if <code>first</code> focus strategy is on, next field would be focused, if <code>last</code> strategy is on, previous field would be focused)</td>
+            </tr>
+            <tr>
+              <td><code>data-parsley-validation-threshold="10"</code></td>
+              <td>Used with trigger option above, for all <code>key</code>- events, do not validate until the field has a certain number of characters. Default is <code>3</code></td>
+            </tr>
+            <tr>
+              <td><code>data-parsley-class-handler="#element"</code></td>
+              <td>Specify the existing DOM container where ParsleyUI should add error and success classes. It is also possible to configure it with a callback function from javascript, see <a href="annotated-source/defaults.html">the annotated source</a>.</td>
+            </tr>
+            <tr>
+              <td><code>data-parsley-errors-container="#element"</code></td>
+              <td>Specify the existing DOM container where ParsleyUI should put the errors. It is also possible to configure it with a callback function from javascript, see <a href="annotated-source/defaults.html">the annotated source</a>.</td>
+            </tr>
+            <tr>
+              <td><code>data-parsley-error-message="my message"</code></td>
+              <td>Customize a unique global message for the field.</td>
+            </tr>
+            <tr>
+              <td><code>data-parsley-`constraint`-message="my message"</code></td>
+              <td>Customize the error message for the field constraint. eg: <code>data-parsley-required-message="this field is required"</code></td>
+            </tr>
+          </tbody>
+        </table>
+	    
+	    <h5>Define Type</h5>
+	    What Type is it . i.e 'data-parsley-type'=>'alphanum'
+	    
+	    <table class="table table-stripped table-bordered">
+            <thead>
+              <tr>
+                <th class="col-md-4" style="width: 400px;">API</th>
+                <th class="col-md-5">Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+               
+                <td>
+                  <b>Required</b>	 
+                  <table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>required</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-required</code></td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-required="true"</code></td>
+                      <td></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-required="false"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+                <td>Validates that a required field has been filled with a non blank value. If <code>data-parsley-required="false"</code>, validator is deactivated and the field is not required.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                  <b>Email</b> 
+                  <table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>type="email"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-type="email"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+                <td>Validates that a value is a valid email address.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Number</b>
+                	<code>data-parsley-type="number"</code></td>
+                <td>Validates that a value is a valid number according to the given <code>step</code>, <code>min</code> and original <code>value</code>.
+                  <br>The default <code>step</code> for HTML5 is "1", which is so counterintuive that Parsley uses a default <code>step</code> of "any" for <code>data-parsley-type="number"</code>.
+                  <span class="label label-warning">Warning!</span> HTML5 <code>type="number"</code> can be counterintuitive. The default step of '1' is near useless. Moreover, for browsers that support it, the value accessible from javascript in case of invalid input is <code>""</code>, so you will never get an error (unless it is also <code>required</code>).</td>
+              </tr>
+              <tr>
+                
+                <td>
+                  <b>Integer</b>
+                  <table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>type="number"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-type="integer"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+                <td>Validates that a value is a valid integer.</td>
+              </tr>
+              <tr>
+                <td>
+                	<b>Digits</b>
+                	<code>data-parsley-type="digits"</code></td>
+                <td>Validates that a value is only digits.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Alphanum</b>
+                	<code>data-parsley-type="alphanum"</code></td>
+                <td>Validates that a value is a valid alphanumeric string.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Url</b>
+                  <table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>type="url"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-type="url"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+                <td>Validates that a value is a valid url.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Minlength</b>
+                	<table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>minlength="6"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-minlength="6"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table></td>
+                <td>Validates that the length of a string is at least as long as the given limit.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Maxlength</b>
+                	<table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>maxlength="10"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-maxlength="10"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table></td>
+                <td>Validates that the length of a string is not longer than the given limit.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Length</b>
+                	<code>data-parsley-length="[6, 10]"</code></td>
+                <td>Validates that a given string length is between some minimum and maximum value.</td>
+              </tr>
+              <tr>
+               
+                <td>
+                	<b>Min</b>
+                  <table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>min="6"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-min="6"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+                <td>Validates that a given input (number or date) or date is greater than or equal to some minimum (number or date.)</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Max</b>
+                  <table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>max="10"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-max="10"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+                <td>Validates that the given input (number or date) is less than or equal to some maximum value (number or date).</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Range</b>
+                  <table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>type="range"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-range="[6, 10]"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+                <td>Validates that a given value (number or date) is between some minimum and maximum values (numbers or dates).</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Pattern</b>
+                  <table class="table-stripped hundred">
+                    <tbody><tr>
+                      <td><code>pattern="\d+"</code></td>
+                      <td><span class="label label-info pull-right">HTML5</span></td>
+                    </tr>
+                    <tr>
+                      <td><code>data-parsley-pattern="\d+"</code></td>
+                      <td></td>
+                    </tr>
+                  </tbody></table>
+                </td>
+                <td>Validates that a value matches a specific regular expression (regex).
+                  <br>Note that patterns are anchored, i.e. must match the whole string.
+                  <br>Parsley deviates from the standard for patterns looking like <code>/<i>pattern</i>/<i>{flag}</i></code>; these are interpreted as literal regexp and are not anchored.
+                </td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>MinCheck</b>
+                	<code>data-parsley-mincheck="3"</code></td>
+                <td>Validates that a certain minimum number of checkboxes in a group are checked.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>MaxCheck</b>
+                	<code>data-parsley-maxcheck="3"</code></td>
+                <td>Validates that a certain maximum number of checkboxes in a group are checked.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                	<b>Check</b>
+                	
+                	<code>data-parsley-check="[1, 3]"</code></td>
+                <td>Validates that the number of checked checkboxes in a group is within a certain range.</td>
+              </tr>
+              <tr>
+                
+                <td>
+                    <b>Equalto</b>
+                	
+                	<code>data-parsley-equalto="#anotherfield"</code></td>
+                <td>Validates that the value is identical to another field's value (useful for password confirmation check).</td>
+              </tr>
+            </tbody>
+          </table>
+
+	<br>
+	We might not exhaust all column properties but you can always cross reference in tabulator - <a href="http://tabulator.info/docs/4.7/columns">column section
+	<br><br>Credit goes to tabulator script!</a>.
+
+</section>
+
+<section id="bulk_delete">
+	<div class="page-header"><h3>4. Bulk Selection/Bulk Delete/Bulk Edit</h3><hr class="notop"></div>
+
+<p>
+	Bulk delete has been implemented so that a user is able to select multiple records and delete or update the records.
+    <br>
+    When activated the user is provided with the option to select the multiple records and delete or update the records.
+</p>
+<p>
+	To enable bulk selection & deletion the user needs to include the following line of code
+	
+<pre class="prettyprint lang-php linenums"> 		  
+      
+       $xcrud->set_bulk_select(false);
+	
+
+</pre>
+
+	<br>
+	
+	A user can give a logic to the bulk deletion such that certain records will have the checkbox and others not.
+	
+	This is done by the following line of code
+	
+	<pre class="prettyprint lang-php linenums"> 		  
+      
+      $xcrud->set_bulk_select(false,'cd_key','=','EBGC57SXM-VW47I6AF-401X7DYM');
+	
+</pre>
+ 
+    The above code states that bulk selection should not be available for the record with the cd_key that is 'EBGC57SXM-VW47I6AF-401X7DYM'.
+
+
+Lastly the user can implement what the bulk selection will do. 
+<br>
+<br>
+The javascript code below is called on the button click and deletes the selected list records.
+<pre class="prettyprint lang-php linenums"> 
+
+    function deleteItems(){
+        var r = confirm("Confirm deletion of " + items.length + " items.");
+        if (r == true) {
+          Xcrud.request('.xcrud-ajax',Xcrud.list_data('.xcrud-ajax',{action: 'bulk_delete', task:'action',selected:items,table:'million',identifier:'id'}))
+          items = [];
+        }       
+    }
+
+</pre>
+
+</p>
+	
+	
+	
+		
+</section>
+
+
+<section id="inline_editing">
+	<div class="page-header"><h3>5. Inline Editing</h3><hr class="notop"></div>
+
+<p>
+	Inline editing is a powerfull feature that allows data to be edited from the list view by just clicking or double clicking the table cell and editing the data. 
+	The user needs to explicitly set the fields that they need to be able to edit through the inline method.
+	To activate the fields for inline editing,the following code is used
+</p>
+
+<pre class="prettyprint lang-php linenums"> 		  
+   $xcrud->fields_inline('customerNumber');
+</pre>	
+<p>
+	You should include all the fields that you want to be able edit using the inline method.
+</p>
+<p>
+	Then you need to specify how those cells/columns become edited. There are two ways. Either through single click or double click
+</p>
+<h4>Single Click</h4>
+<p>With single click way, user has to click the cell once for it to become editable</p>
+<pre class="prettyprint lang-php linenums"> 		  
+   $xcrud->inline_edit_click('single_click');
+</pre>
+
+
+<h4>Double Click</h4>
+<p>With double click way, user has to double click the cell to become editable</p>
+<pre class="prettyprint lang-php linenums"> 		  
+   $xcrud->inline_edit_click('double_click');
+</pre>
+    
+<p>
+	
+	
+		
+</section>
+
+<section id="toast_alerts">
+	<div class="page-header"><h3>6. Toast Alerts</h3><hr class="notop"></div>
+<p>
+	Toast Alerts provide a nice way of alerting the user without intrusion and discruption of the current activity.
+	To use toast alerts in xCRUD you need to activate them from the config files. You also need to define which colors to show for either success or failure
+</p>
+
+<p>
+	You will ammend the following lines of code in the file 'xcrud/xcrud_config.php'. 
+</p>	
+
+<pre class="prettyprint lang-php linenums"> 		      
+    public static $load_toast = true; //loads the toast js
+    public static $activate_toast_alerts = true; // activates toast alerts   
+	public static $toast_success_color = '#1a5589'; //Sets the success color for toast message
+	public static $toast_error_color = '#ff6666'; //Sets the fail color for the toast message	
+</pre>	
+
+<p>After the lines above have been activated, all alerts will now be in the form of toast alerts. The default configuration of the toast alerts is to appear on the bottom right section of the screen for 10 seconds. 
+	This can be changed from xcrud.js file.</p>
+
+</section>
+
+<section id="form_edit_nav">
+	<div class="page-header"><h3>7. Form Field Grouping.</h3><hr class="notop"></div>
+
+<p>
+	With this feature, you can now group fields in the form view. By grouping you are able place certain fields under a group.
+</p>
+
+<p>
+	To group fields you write the following code
+</p>	
+
+<pre class="prettyprint lang-php linenums"> 		     
+   $xcrud->fields_arrange('firstName,lastName,extension,officeCode','Group 1-Names',true);	
+</pre>	
+
+<p>	
+	To code above states the folowing.
+	The first parameter specifies the fields to be included in the a group, So the fields 'firstName,lastName,extension,officeCode' will belong to the group 'Group 1-Names'.
+	The second parameter specifies the group name which for our case is 'Group 1-Names'
+	The third parameter is boolean which specifies whether to show or ommit the group name. If true, the group name is displayed.
+</p>
+
+<p>
+	The groups will appear in the sequence they are defined.
+	If the $xcrud->fields_arrange is not defined, the form will have no grouping. 
+</p>	
+<p>
+	<h5 style="color:#ff0000">IMPORTANT!</h5>
+	You should not include a field in more than one group. If you do so it will appear in the last included group and rearrange the groups in a wrong order.
+	
+</p>
+
+
+</section>
+
+<section id="toast_alerts">
+	<div class="page-header"><h3>8. Form Navigation (Next - Previous)</h3><hr class="notop"></div>
+<p>
+	With this feature users are able to move to the next record or previous record when in form view either edit mode or view mode.
+</p>
+
+<p>
+	To activate the next and previous navigation in form view, the code will read as follows
+</p>	
+
+<pre class="prettyprint lang-php linenums"> 		      
+    $xcrud->set_next_previous(true);	
+</pre>	
+
+<P>
+	With the above code, the next and previous buttons will be displayed on the form and the user will be able to navigate to the next or previous record
+</P>
+
+</section>
+
+<section id="4_resources_and_thanks">
+	<div class="page-header"><h3>9. Resources and thanks</h3><hr class="notop"></div>
+<p>
+	jQuery - <a href="http://jquery.com/">http://jquery.com/</a></p>
+<p>
+	jQuery UI - <a href="http://jqueryui.com/">http://jqueryui.com/</a></p>
+<p>
+	jQuery-Timepicker-Addon - <a href="https://github.com/trentrichardson/jQuery-Timepicker-Addon">https://github.com/trentrichardson/jQuery-Timepicker-Addon</a></p>
+<p>
+	PhpLetter - <a href="http://www.phpletter.com/Our-Projects/AjaxFileUpload/">http://www.phpletter.com/Our-Projects/AjaxFileUpload/</a></p>
+<p>
+	Twitter Bootstrap - <a href="http://getbootstrap.com/">http://getbootstrap.com/</a></p>
+<p>
+	Icomoon - <a href="http://icomoon.io/">http://icomoon.io/</a></p>
+	
+<p>
+	Tabulator - <a href="http://tabulator.info/">http://tabulator.info/</a></p>	
+	
+<p>
+	Parsley - <a href="https://parsleyjs.org/">https://parsleyjs.org/</a></p>		
+</section>
+
+	</div>
+</body>
+</html>

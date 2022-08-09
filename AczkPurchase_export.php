@@ -1,0 +1,23 @@
+<?php
+include('header.php');
+include_once('framework/framework.php');
+$framework = Xcrud::get_instance();
+$framework->language('zh-HK');
+$framework->table_name('貨品');
+$framework->table('acz_kProduct');
+$framework->where('purged IS NULL');
+$framework->relation('product_type', 'acz_lProductType', 'id', 'name');
+$framework->columns('price_override, reference, weight_class, volumn_class, purged', true);
+$framework->column_pattern('weight', '<span style="white-space: nowrap">{weight} {weight_class}</span>');
+$framework->column_pattern('volumn', '<span style="white-space: nowrap">{volumn} {volumn_class}</span>');
+$framework->label(array('click' => '點擊率', 'details' => '詳細信息顯示次數', 'purchase_add' => '添加次數', 'purchase_remove' => '移除次數', 'name' => '產品名稱', 'information' => '相關信息', 'photo' => '產品圖片', 'product_type' => '分類', 'sku' => 'SKU', 'price' => '價格', 'price_override' => '會員價格', 'weight' => '重量', 'weight_class' => '重量單位', 'volumn' => '溶量', 'volumn_class' => '溶量單位', 'stock_quantity' => '庫存', 'stock_status' => '庫存状况', 'active' => '是否可用', 'made' => '創建時間', 'revised' => '最後修改時間'));
+$framework->fields('reference, price_override, made, revised, purged', true);
+$framework->order_by('revised', 'desc');
+$framework->change_type('photo', 'image', '', array('not_rename' => false));
+$framework->change_type('price', 'price', '', array('prefix' => '$'));
+$framework->unset_add();
+$framework->unset_edit();
+$framework->unset_remove();
+echo $framework->render();
+include('modal.php');
+include('footer.php');
